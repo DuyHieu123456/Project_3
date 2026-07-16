@@ -3,14 +3,14 @@ package com.javaweb.model.dto;
 import java.util.List;
 
 public class AssignmentBuildingDTO {
-    private Long buildingId;
+    private Integer buildingId;
     private List<Long> staffs;
 
-    public Long getBuildingId() {
+    public Integer getBuildingId() {
         return buildingId;
     }
 
-    public void setBuildingId(Long buildingId) {
+    public void setBuildingId(Integer buildingId) {
         this.buildingId = buildingId;
     }
 

@@ -90,22 +90,27 @@ public class BuildingEntity {
     private String avatar;
 
     @OneToMany(mappedBy = "building")
-    private List<RentAreaEntity> rentAreaEntities;
+    private List<RentAreaEntity> rentAreaEntities = new ArrayList<>();
 
-    @ManyToMany
-    @JoinTable(
-            name = "assignmentbuilding",
-            joinColumns = @JoinColumn(name = "buildingid"),
-            inverseJoinColumns = @JoinColumn(name = "staffid")
-    )
-    private List<UserEntity> users = new ArrayList<>();
+    @OneToMany(mappedBy = "building")
+    private List<AssignmentBuilding> assignmentBuildings = new ArrayList<>();
 
-    public List<UserEntity> getUsers() {
-        return users;
+//
+//    @ManyToMany
+//    @JoinTable(
+//            name = "assignmentbuilding",
+//            joinColumns = @JoinColumn(name = "buildingid"),
+//            inverseJoinColumns = @JoinColumn(name = "staffid")
+//    )
+//    private List<UserEntity> users = new ArrayList<>();
+
+
+    public List<AssignmentBuilding> getAssignmentBuildings() {
+        return assignmentBuildings;
     }
 
-    public void setUsers(List<UserEntity> users) {
-        this.users = users;
+    public void setAssignmentBuildings(List<AssignmentBuilding> assignmentBuildings) {
+        this.assignmentBuildings = assignmentBuildings;
     }
 
     private String district;

@@ -9,4 +9,6 @@ import java.util.List;
 public interface BuildingRepository extends JpaRepository<BuildingEntity, Integer>, BuildingRepositoryCustom {
     List<BuildingEntity> findByIdIn(List<Long> ids);
     void deleteByIdIn(List<Integer> ids);
+
+    void deleteAllById(Integer id);
 }

@@ -322,10 +322,10 @@
 
         $.ajax({
         url: "/api/building/assignment",
-        type: "POST",
+        type: "PUT",
         data: JSON.stringify(data),
         contentType: "application/json",
-        dataType: "json",
+        // dataType: "json",
         success: function(response){
         $('#assignmentBuildingModal').modal('hide');
         alert('Giao tòa nhà thành công!');
@@ -371,7 +371,7 @@
             url: "/api/building/" + data,
             data: JSON.stringify(data),
             contentType: "application/json",
-            dataType: "JSON",
+            // dataType: "JSON",
             success: function (respond) {
                 alert('Đã xóa thành công!');
                 location.reload();
@@ -381,7 +381,6 @@
             }
         });
     }
-</script>
 </script>
 </body>
 </html>

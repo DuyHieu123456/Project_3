@@ -304,7 +304,7 @@
             method: 'POST',
             data: JSON.stringify(data),
             contentType: 'application/json',
-            // dataType: 'json',
+            dataType: 'json',
             success: function(response) {
                 alert('Lưu thông tin tòa nhà thành công!');
                 window.location.href = "/admin/building-list";
